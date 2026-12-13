@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPEAKUP — онлайн-школа английского и подготовка к IELTS / TOEFL</title>
+<meta name="description" content="Заговори на английском уверенно и сдай IELTS на 7.5+. Персональная программа, разговорные клубы, пробный урок бесплатно.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="#top" class="logo" aria-label="SPEAKUP">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#4F46E5"/><path d="M9 21c0-5 3-9 7-9s7 4 7 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/><circle cx="16" cy="21" r="2.4" fill="#10B981"/></svg>
+      SPEAK<span>UP</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Навигация">
+      <a href="#about">О школе</a>
+      <a href="#test">Тест уровня</a>
+      <a href="#programs">Программы</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#reviews">Отзывы</a>
+      <button class="btn btn-primary menu-cta" data-open-modal>Бесплатный урок</button>
+    </nav>
+    <button class="btn btn-primary nav-cta" data-open-modal>Бесплатный урок</button>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Онлайн-школа · IELTS и TOEFL</span>
+        <h1>Заговори на английском уверенно и сдай IELTS на 7.5+</h1>
+        <p class="lead">Персональная программа, живые разговорные клубы с носителями и преподаватели, которые ведут вас к конкретному баллу, а не «просто к знаниям».</p>
+        <div class="actions">
+          <a href="#test" class="btn btn-primary">Пройти экспресс-тест</a>
+          <button class="btn btn-ghost" data-open-modal>Записаться на пробный урок</button>
+        </div>
+        <div class="proof">
+          <div class="avatars" aria-hidden="true"><i style="background:#818CF8"></i><i style="background:#34D399"></i><i style="background:#FBBF24"></i><i style="background:#F472B6"></i></div>
+          <div><strong>4.9/5</strong> <span class="stars" aria-hidden="true">★★★★★</span><br><small>1200+ студентов уже учатся и сдали экзамены</small></div>
+        </div>
+      </div>
+
+      <aside class="ui-card" aria-label="Пример прогресса студента">
+        <div class="ui-top">
+          <div class="ui-user"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#E0E7FF"/><circle cx="20" cy="16" r="6" fill="#4F46E5"/><path d="M8 34c2-7 7-9 12-9s10 2 12 9" fill="#4F46E5"/></svg><div><b>Алина К.</b><small>Неделя 9 из 16</small></div></div>
+          <span class="badge badge-green">+1 уровень</span>
+        </div>
+        <div class="level">
+          <div class="lv">B1<small>старт</small></div>
+          <svg width="40" height="14" viewBox="0 0 40 14" aria-hidden="true"><path d="M0 7h36m-6-6 6 6-6 6" stroke="#4F46E5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="lv lv-now">B2<small>сейчас</small></div>
+        </div>
+        <div class="meter"><div class="meter-row"><span>IELTS Speaking</span><b>6.5 / 7.5</b></div><div class="bar"><i style="width:78%"></i></div></div>
+        <div class="meter"><div class="meter-row"><span>Лексика</span><b>1 240 слов</b></div><div class="bar"><i style="width:62%"></i></div></div>
+        <div class="club">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+          <div><b>Speaking Club: Travel &amp; Culture</b><small>Сегодня, 19:00 · с носителем из Лондона</small></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- BENTO -->
+  <section class="section" id="programs">
+    <div class="container">
+      <h2>Всё, чтобы английский стал привычкой</h2>
+      <p class="sub">Четыре инструмента, которые работают вместе — от первого урока до экзамена.</p>
+      <div class="bento">
+        <article class="card b-big">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg></div>
+          <h3>Персональная программа</h3>
+          <p>После диагностики составляем маршрут под вашу цель и срок: работа, переезд или конкретный балл IELTS. Каждые две недели корректируем план по результатам.</p>
+          <ul class="chips"><li>Диагностика</li><li>Цель по баллам</li><li>Отчёт раз в 2 недели</li></ul>
+        </article>
+        <article class="card b-wide">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
+          <h3>Разговорные клубы с носителями</h3>
+          <p>Мини-группы до 6 человек, 5 раз в неделю. Практика без страха ошибиться.</p>
+        </article>
+        <article class="card b-sm">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h5"/></svg></div>
+          <h3>Тренажёр лексики</h3>
+          <p>Карточки с интервальным повторением — 10 минут в день.</p>
+        </article>
+        <article class="card b-sm">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Гибкий график</h3>
+          <p>Уроки с 7:00 до 23:00, перенос за 3 часа.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section section-tint" id="test">
+    <div class="container quiz-wrap">
+      <div>
+        <h2>Узнайте свой уровень за 1 минуту</h2>
+        <p class="sub">Три вопроса от базового до продвинутого. Результат — приблизительный, точный определим на пробном уроке.</p>
+      </div>
+      <div class="card quiz" id="quiz" aria-live="polite">
+        <div id="quizBody">
+          <div class="quiz-head"><span id="qCount">Вопрос 1 из 3</span><span id="qPct">0%</span></div>
+          <div class="bar"><i id="qBar" style="width:33%"></i></div>
+          <h3 id="qText" class="q-text"></h3>
+          <div id="qOpts" class="opts"></div>
+        </div>
+        <div id="quizResult" class="result" hidden>
+          <span class="badge badge-green">Ваш предполагаемый уровень</span>
+          <div class="res-level" id="resLevel"></div>
+          <p id="resText"></p>
+          <div class="actions">
+            <button class="btn btn-primary" id="resBook">Забрать план обучения на пробном уроке</button>
+            <button class="btn btn-ghost" id="resRetry">Пройти заново</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <h2>Тарифы</h2>
+      <p class="sub">Пробный урок бесплатный. Без скрытых платежей, отмена в любой момент.</p>
+      <div class="toggle-row">
+        <span id="lblM" class="on">Месяц</span>
+        <button class="switch" id="billSwitch" role="switch" aria-checked="false" aria-label="Оплата за год"><i></i></button>
+        <span id="lblY">Год <b class="badge badge-green">−20%</b></span>
+      </div>
+      <div class="plans">
+        <article class="card plan">
+          <h3>Start</h3><p class="muted">Самостоятельно + клубы</p>
+          <div class="price"><span class="amount" data-price="29">$29</span><small>/мес</small></div>
+          <p class="save" hidden>Экономия за год</p>
+          <ul class="list"><li>Безлимитные разговорные клубы</li><li>Тренажёр лексики</li><li>Тест уровня и план обучения</li></ul>
+          <button class="btn btn-ghost block" data-plan="Start">Выбрать тариф</button>
+        </article>
+        <article class="card plan plan-pro">
+          <span class="ribbon">Популярный</span>
+          <h3>Pro</h3><p class="muted">8 уроков с преподавателем в месяц</p>
+          <div class="price"><span class="amount" data-price="89">$89</span><small>/мес</small></div>
+          <p class="save" hidden>Экономия за год</p>
+          <ul class="list"><li>8 индивидуальных уроков</li><li>Клубы с носителями</li><li>Проверка домашних заданий</li><li>Персональная программа</li></ul>
+          <button class="btn btn-primary block" data-plan="Pro">Выбрать тариф</button>
+        </article>
+        <article class="card plan">
+          <h3>IELTS Intensive</h3><p class="muted">Интенсив с гарантией результата</p>
+          <div class="price"><span class="amount" data-price="149">$149</span><small>/мес</small></div>
+          <p class="save" hidden>Экономия за год</p>
+          <ul class="list"><li>12 уроков + 4 пробных экзамена</li><li>Разбор Writing и Speaking</li><li>Не набрали цель — доучиваем бесплатно</li></ul>
+          <button class="btn btn-ghost block" data-plan="IELTS Intensive">Выбрать тариф</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section section-tint" id="reviews">
+    <div class="container">
+      <h2>Результаты студентов</h2>
+      <p class="sub">Реальные цели и сроки — без «магии за неделю».</p>
+      <div class="reviews">
+        <article class="card review">
+          <div class="rev-head"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#E0E7FF"/><circle cx="22" cy="17" r="7" fill="#4F46E5"/><path d="M8 38c2-8 8-10 14-10s12 2 14 10" fill="#4F46E5"/></svg><div><b>Дарья М.</b><small>Маркетолог, переезд в Канаду</small></div></div>
+          <div class="result-pill">A2 → IELTS 7.0 за 5 месяцев</div>
+          <p>«Преподаватель сразу разложил Writing по критериям. Раньше я не понимала, за что теряю баллы, — теперь это очевидно.»</p>
+        </article>
+        <article class="card review">
+          <div class="rev-head"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#D1FAE5"/><circle cx="22" cy="17" r="7" fill="#10B981"/><path d="M8 38c2-8 8-10 14-10s12 2 14 10" fill="#10B981"/></svg><div><b>Руслан Т.</b><small>Backend-разработчик</small></div></div>
+          <div class="result-pill">B1 → свободные созвоны за 3 месяца</div>
+          <p>«Клубы — главное. Через месяц перестал переводить в голове и провёл демо для европейских клиентов.»</p>
+        </article>
+        <article class="card review">
+          <div class="rev-head"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#FEF3C7"/><circle cx="22" cy="17" r="7" fill="#D97706"/><path d="M8 38c2-8 8-10 14-10s12 2 14 10" fill="#D97706"/></svg><div><b>Милана С.</b><small>Студентка, поступление в магистратуру</small></div></div>
+          <div class="result-pill">TOEFL 68 → 102 за 4 месяца</div>
+          <p>«Пробные экзамены каждые две недели сняли страх. На реальном тесте всё было знакомо.»</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL FORM -->
+  <section class="section" id="signup">
+    <div class="container">
+      <div class="card cta-card">
+        <div>
+          <h2>Запишитесь на бесплатный пробный урок</h2>
+          <p class="sub">30 минут: определим уровень, поставим цель и составим план. Ответим в течение часа.</p>
+        </div>
+        <form class="lead-form" novalidate>
+          <div class="form-meta" hidden></div>
+          <label>Имя<input name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться"><em class="err"></em></label>
+          <label>Telegram или WhatsApp<input name="contact" type="text" autocomplete="tel" placeholder="@username или +7 700 000 00 00"><em class="err"></em></label>
+          <label>Ваша цель
+            <select name="goal"><option value="">Выберите цель</option><option>Для себя</option><option>Работа</option><option>IELTS</option></select><em class="err"></em>
+          </label>
+          <button class="btn btn-primary block" type="submit">Записаться на урок</button>
+          <p class="fine">Нажимая кнопку, вы соглашаетесь на обработку данных.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container foot-grid">
+    <div><a href="#top" class="logo">SPEAK<span>UP</span></a><p class="muted">Онлайн-школа английского и подготовки к IELTS / TOEFL.</p></div>
+    <div><b>Разделы</b><a href="#test">Тест уровня</a><a href="#pricing">Тарифы</a><a href="#reviews">Отзывы</a></div>
+    <div><b>Контакты</b><a href="mailto:hello@speakup.school">hello@speakup.school</a><a href="https://t.me/speakup_school">Telegram</a><a href="https://wa.me/77000000000">WhatsApp</a></div>
+  </div>
+  <div class="container copy">© <span id="year">2026</span> SPEAKUP. Все права защищены.</div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="modal-box card">
+    <button class="close" id="mClose" aria-label="Закрыть">×</button>
+    <h3 id="mTitle">Запись на пробный урок</h3>
+    <form class="lead-form" novalidate>
+      <div class="form-meta" hidden></div>
+      <label>Имя<input name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться"><em class="err"></em></label>
+      <label>Telegram или WhatsApp<input name="contact" type="text" autocomplete="tel" placeholder="@username или +7 700 000 00 00"><em class="err"></em></label>
+      <label>Ваша цель
+        <select name="goal"><option value="">Выберите цель</option><option>Для себя</option><option>Работа</option><option>IELTS</option></select><em class="err"></em>
+      </label>
+      <button class="btn btn-primary block" type="submit">Отправить заявку</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
